@@ -79,7 +79,7 @@ default project `Other` (public), as in the other feeds.
 
 ### Shared libraries
 
-`Unite.Data.Context` 12.10.33, `Unite.Indices.Context` 13.10.0 (latest
+`Unite.Data.Context` 12.11.0, `Unite.Indices.Context` 13.10.0 (latest
 13.10.20), `Unite.Cache` 1.0.0 (latest 1.3.0), `Unite.Essentials.Tsv` 4.2.0.
 
 ### CI
